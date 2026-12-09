@@ -1,0 +1,6 @@
+MILO LOCK (paste verbatim every scene): small orange tabby, round face, big amber eyes, white chest patch, short tail, dark tip. Seed 7, same still.
+TEMPLATE: [LOCK] + [scene] + rainy night, warm paper-lantern glow, teal shadows, cinematic 24fps, shallow depth, film grain.
+TOOLS: Midjourney v7 stills; Kling 2.1 video, 720p, 24fps, creativity 0.3; Topaz upscale 2x; sound: ElevenLabs soft narrator, rain loop -18dB, lantern hum 220Hz sine -24dB, same mix every scene.
+WORKFLOW: 1) lock still 2) storyboard 4 scenes 3) generate each scene with LOCK verbatim 4) motion-brush Milo only 5) grade teal-orange LUT 6) QC each cut: eyes, patch, tail vs still.
+SCENES: 1) Rainy street: Milo under an awning, rain streaks, distant lantern glow. 2) Alley: Milo follows a floating lantern, puddles ripple. 3) Lantern shop: warm close-up, amber eyes catch light. 4) Finale: lantern rises, Milo watches, glow fills frame, hum swells.
+QC: reject any shot where patch, eyes or tail drift; regenerate, same seed.
